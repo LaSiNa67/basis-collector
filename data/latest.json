@@ -1,180 +1,185 @@
 {
-  "generated_utc": "2026-12-21T00:56:23Z",
-  "session": "WEEKEND",
-  "reference_age_hours": 51.94,
+  "generated_utc": "2026-12-21T06:51:21Z",
+  "session": "PREMARKET",
+  "reference_age_hours": 57.86,
   "tokens": [
     {
       "symbol": "AAPLx",
       "underlying": "AAPL",
       "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
-      "onchain_usd": 338.7103405580746,
+      "onchain_usd": 336.36571152125936,
       "reference_usd": 337.76,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 28.14,
+      "basis_bps": -41.28,
       "baseline": {
-        "mean_bps": -17.92,
+        "mean_bps": -17.89,
         "sd_bps": 40.24,
-        "n": 1597
+        "n": 1598
       },
-      "dislocation_sigma": 1.14,
+      "dislocation_sigma": -0.58,
       "unusual": false
     },
     {
       "symbol": "NVDAx",
       "underlying": "NVDA",
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-      "onchain_usd": 139.1497040805212,
+      "onchain_usd": 143.9477514809782,
       "reference_usd": 141.22,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": -146.6,
+      "basis_bps": 193.16,
       "baseline": {
-        "mean_bps": -7.93,
-        "sd_bps": 99.76,
-        "n": 1597
+        "mean_bps": -8.02,
+        "sd_bps": 99.79,
+        "n": 1598
       },
-      "dislocation_sigma": -1.39,
-      "unusual": false
+      "dislocation_sigma": 2.02,
+      "unusual": true
     },
     {
       "symbol": "TSLAx",
       "underlying": "TSLA",
       "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "onchain_usd": 392.75445674912345,
+      "onchain_usd": 402.2882372304119,
       "reference_usd": 393.33,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": -14.63,
+      "basis_bps": 227.75,
       "baseline": {
         "mean_bps": -1.09,
-        "sd_bps": 71.98,
-        "n": 1597
+        "sd_bps": 71.96,
+        "n": 1598
       },
-      "dislocation_sigma": -0.19,
-      "unusual": false
+      "dislocation_sigma": 3.18,
+      "unusual": true
     },
     {
       "symbol": "MSTRx",
       "underlying": "MSTR",
       "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
-      "onchain_usd": 60.38719107522215,
+      "onchain_usd": 60.564036564023475,
       "reference_usd": 59.15,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 209.16,
+      "basis_bps": 239.06,
       "baseline": {
-        "mean_bps": 14.34,
-        "sd_bps": 208.53,
-        "n": 1597
+        "mean_bps": 14.46,
+        "sd_bps": 208.52,
+        "n": 1598
       },
-      "dislocation_sigma": 0.93,
+      "dislocation_sigma": 1.08,
       "unusual": false
     },
     {
       "symbol": "GOOGLx",
       "underlying": "GOOGL",
       "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
-      "onchain_usd": 285.20555455895277,
+      "onchain_usd": 292.13826227770113,
       "reference_usd": 282.49,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 96.13,
+      "basis_bps": 341.54,
       "baseline": {
-        "mean_bps": 7.59,
+        "mean_bps": 7.64,
         "sd_bps": 83.14,
-        "n": 1597
+        "n": 1598
       },
-      "dislocation_sigma": 1.06,
-      "unusual": false
+      "dislocation_sigma": 4.02,
+      "unusual": true
     },
     {
       "symbol": "METAx",
       "underlying": "META",
       "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
-      "onchain_usd": 713.1784684617627,
+      "onchain_usd": 726.7871592676275,
       "reference_usd": 712.46,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 10.08,
+      "basis_bps": 201.09,
       "baseline": {
         "mean_bps": 7.55,
-        "sd_bps": 80.24,
-        "n": 1597
+        "sd_bps": 80.21,
+        "n": 1598
       },
-      "dislocation_sigma": 0.03,
-      "unusual": false
+      "dislocation_sigma": 2.41,
+      "unusual": true
     },
     {
       "symbol": "AMZNx",
       "underlying": "AMZN",
       "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
-      "onchain_usd": 265.556986438383,
+      "onchain_usd": 266.76572019356763,
       "reference_usd": 264.38,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 44.52,
+      "basis_bps": 90.24,
       "baseline": {
-        "mean_bps": -6.92,
-        "sd_bps": 66.27,
-        "n": 1597
+        "mean_bps": -6.89,
+        "sd_bps": 66.26,
+        "n": 1598
       },
-      "dislocation_sigma": 0.78,
+      "dislocation_sigma": 1.47,
       "unusual": false
     },
     {
       "symbol": "SPYx",
       "underlying": "SPY",
       "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
-      "onchain_usd": 727.7914883041992,
+      "onchain_usd": 729.3689384674425,
       "reference_usd": 727.39,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 5.52,
+      "basis_bps": 27.21,
       "baseline": {
         "mean_bps": 3.72,
-        "sd_bps": 36.19,
-        "n": 1597
+        "sd_bps": 36.18,
+        "n": 1598
       },
-      "dislocation_sigma": 0.05,
+      "dislocation_sigma": 0.65,
       "unusual": false
     },
     {
       "symbol": "QQQx",
       "underlying": "QQQ",
       "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
-      "onchain_usd": 677.1779521640414,
+      "onchain_usd": 680.219828611029,
       "reference_usd": 677.9,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": -10.65,
+      "basis_bps": 34.22,
       "baseline": {
         "mean_bps": -6.0,
-        "sd_bps": 55.96,
-        "n": 1597
+        "sd_bps": 55.94,
+        "n": 1598
       },
-      "dislocation_sigma": -0.08,
+      "dislocation_sigma": 0.72,
       "unusual": false
     },
     {
       "symbol": "COINx",
       "underlying": "COIN",
       "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
-      "onchain_usd": 94.66686530475039,
+      "onchain_usd": 95.06891659145553,
       "reference_usd": 93.67,
-      "reference_age_hours": 51.94,
+      "reference_age_hours": 57.86,
       "reference_is_live": false,
-      "basis_bps": 106.42,
+      "basis_bps": 149.35,
       "baseline": {
-        "mean_bps": -15.56,
-        "sd_bps": 153.81,
-        "n": 1597
+        "mean_bps": -15.48,
+        "sd_bps": 153.79,
+        "n": 1598
       },
-      "dislocation_sigma": 0.79,
+      "dislocation_sigma": 1.07,
       "unusual": false
     }
   ],
-  "unusual": [],
+  "unusual": [
+    "NVDAx",
+    "TSLAx",
+    "GOOGLx",
+    "METAx"
+  ],
   "notes": {
     "basis_bps": "(onchain - reference) / reference * 10000. Positive = token above reference.",
     "reference_age_hours": "Hours since the last real closing print. 0 while the market trades.",
